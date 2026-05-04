@@ -1,0 +1,2 @@
+# DetecciondeEnfermedad
+Proyecto Norbert Wiener
